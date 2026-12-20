@@ -1,7 +1,7 @@
 ﻿// ===== AUTO-FIX PHOTO ENDINGS (jpg / jpeg / png / webp) =====
 document.addEventListener("error", function (e) {
   const img = e.target;
-  if (!img || img.tagName !== "IMG" || !img.src.includes("/images/products/")) return;
+  if (!img || img.tagName !== "IMG" || !img.src.includes("images/products/")) return;
   const exts = ["jpg", "jpeg", "png", "webp"];
   const i = Number(img.dataset.extTry || 0);
   if (i >= exts.length) return;
@@ -39,7 +39,7 @@ const categoryNames = {
 
 // ===== HELPER FUNCTIONS =====
 const money = n => "Rs. " + n.toLocaleString("en-US");
-const photo = (p, n) => `/images/products/${p.slug}/${n}.${IMG_EXT}`;
+const photo = (p, n) => `images/products/${p.slug}/${n}.${IMG_EXT}`;
 
 function whatsappLink(p) {
   const msg = p
@@ -189,4 +189,5 @@ document.querySelectorAll("[data-whatsapp], #waFloat").forEach(link => {
   link.target = "_blank";
   link.rel = "noopener";
 });
+
 

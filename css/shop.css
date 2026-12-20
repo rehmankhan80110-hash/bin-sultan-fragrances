@@ -472,3 +472,15 @@ body {
     font-size: 14px;
   }
 }
+/* FINAL GREEN ORDER BUTTON */
+.card-buttons a.btn:not(.outline) {
+  background: #25D366 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #25D366 !important;
+}
+
+.card-buttons a.btn:not(.outline):hover {
+  background: #1DA851 !important;
+  color: #FFFFFF !important;
+  border-color: #1DA851 !important;
+}

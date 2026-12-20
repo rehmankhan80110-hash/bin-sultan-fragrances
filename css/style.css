@@ -1647,3 +1647,38 @@ body > .header .nav a.active {
         padding: 45px 18px;
     }
 }
+/* Smaller Save Badge */
+.save-badge {
+  font-size: 10px !important;
+  padding: 4px 8px !important;
+  top: 8px;
+  left: 8px;
+  letter-spacing: 0 !important;
+}
+/* Green Order Button */
+.card-buttons .btn:not(.outline) {
+  background: #25D366 !important;
+  color: #FFFFFF !important;
+  border-color: #25D366 !important;
+}
+
+.card-buttons .btn:not(.outline):hover {
+  background: #1DA851 !important;
+  color: #FFFFFF !important;
+  border-color: #1DA851 !important;
+}
+/* WhatsApp Order Buttons - Green */
+.shop-grid .card-buttons a.btn,
+.shop-grid a.btn.small,
+#modalOrder {
+  background: #25D366 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #25D366 !important;
+}
+
+.shop-grid .card-buttons a.btn:hover,
+.shop-grid a.btn.small:hover,
+#modalOrder:hover {
+  background: #1DA851 !important;
+  color: #FFFFFF !important;
+}

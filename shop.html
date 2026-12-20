@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | BIN SULTAN Fragrance</title>
+  <meta name="description" content="Shop premium long-lasting perfumes from BIN SULTAN Fragrance. Order easily on WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/shop.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="/images/logo.png" alt="BIN SULTAN logo">
+      <span class="logo-text">
+        <span class="logo-urdu">بن سلطان</span>
+        <span class="logo-en">BIN SULTAN</span>
+      </span>
+    </a>
+    <nav class="nav">
+  <a href="/index.html">Home</a>
+  <a href="/shop.html" class="active">Shop</a>
+  <a href="/css/about.html">About</a>
+  <a href="/css/contact.html">Contact</a>
+</nav>
+</header>>
+
+
+  <!-- PAGE TITLE -->
+  <section class="page-banner">
+    <h1>Our Collection</h1>
+    <p>Choose your signature scent and order in one tap on WhatsApp.</p>
+  </section>
+
+  <!-- SHOP -->
+  <section class="section shop">
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-cat="all">All</button>
+      <button class="filter-btn" data-cat="him">For Him</button>
+      <button class="filter-btn" data-cat="her">For Her</button>
+      <button class="filter-btn" data-cat="unisex">Unisex</button>
+      <button class="filter-btn" data-cat="oud">Oud &amp; Attar</button>
+    </div>
+
+    <div class="shop-grid" id="productGrid"></div>
+  </section>
+
+  <!-- PRODUCT POPUP -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-gallery">
+        <img id="modalMain" src="" alt="">
+        <div class="thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="modal-info">
+        <p class="modal-cat" id="modalCat"></p>
+        <h2 id="modalName"></h2>
+        <p class="modal-size" id="modalSize"></p>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <a href="#" class="btn" id="modalOrder" target="_blank" rel="noopener">Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="#" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer-brand">BIN SULTAN FRAGRANCE</p>
+    <div class="footer-links">
+    <a href="/index.html">Home</a>
+<a href="/shop.html">Shop</a>
+<a href="/css/about.html">About</a>
+<a href="/css/contact.html">Contact</a>
+    </div>
+    <p>&copy; 2026 BIN SULTAN Fragrance. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
+

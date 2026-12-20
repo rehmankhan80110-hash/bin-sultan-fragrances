@@ -1682,3 +1682,23 @@ body > .header .nav a.active {
   background: #1DA851 !important;
   color: #FFFFFF !important;
 }
+/* BIN SULTAN Social Media Links */
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  color: #D5B477;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #FFFFFF;
+}
